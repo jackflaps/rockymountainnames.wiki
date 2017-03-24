@@ -1,3 +1,7 @@
+Three (very basic!) user classes and the minimum required tasks for each are provided below. A minimally functional CoLA product must meet all of the requirements presented here.
+
+## User tasks
+
 **A public user can:**
 
 * view an Entity ("retrieve an HTML representation of a[n Entity]")
